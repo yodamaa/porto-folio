@@ -13,7 +13,7 @@
       </nav>
       <div class="flex items-center gap-3">
         <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium bg-success-container text-success-container-on font-sans" style="color: var(--color-on-success-container)">
-          <span class="w-2 h-2 rounded-full bg-success animate-pulse"></span>
+          <span class="w-2 h-2 rounded-full bg-success"></span>
           Tersedia untuk proyek baru
         </span>
       </div>
