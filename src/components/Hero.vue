@@ -6,10 +6,10 @@
           <span>Full-Stack Web Developer • Jakarta, ID</span>
         </div>
         <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-semibold tracking-tight leading-tight md:leading-tight text-on-background">
-          Membangun arsitektur web yang presisi, cepat, dan berdampak nyata.
+          Full-Stack Web Developer based in Jakarta, ID
         </h1>
         <p class="font-sans text-lg text-on-surface-variant max-w-2xl leading-relaxed">
-          Halo, saya Rehan Egi Junior. Spesialis dalam pengembangan sistem frontend kompleks, performa web tingkat lanjut, dan arsitektur desain yang bersih.
+          Rehan Egi Junior. Full-Stack Developer dengan pengalaman lebih dari 3 tahun dalam pengembangan aplikasi web menggunakan Laravel, PHP, JavaScript, dan MySQL. Berpengalaman mengembangkan dan memelihara sistem ERP, HRIS, serta platform reseller, termasuk pengembangan fitur frontend dan backend, REST API integration, dan database management.
         </p>
         <div class="flex flex-wrap items-center gap-4 pt-2">
           <a href="#kontak" class="inline-flex items-center justify-center px-6 py-3 rounded-sm bg-primary text-on-primary font-medium text-sm hover:bg-primary-container transition-all duration-120 ease-out shadow-sm">

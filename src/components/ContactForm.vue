@@ -31,7 +31,7 @@ import AppInput from './InputField.vue'
 import AppButton from './Button.vue'
 
 const form = ref({
-  email: 'raka.pratama@example.com' as string,
+  email: 'rehanej47@gmail.com' as string,
   subject: '' as string,
   message: '' as string
 })

@@ -10,7 +10,7 @@
         <div class="text-label-sm text-on-surface-variant font-sans">Waktu muat (TTFB)</div>
       </div>
       <div class="bg-surface-container-low p-6 rounded-md transition-colors duration-150 ease-out hover:bg-surface-dim">
-        <div class="text-3xl font-mono font-medium text-on-background num-font tabular-nums mb-1">6+</div>
+        <div class="text-3xl font-mono font-medium text-on-background num-font tabular-nums mb-1">3+</div>
         <div class="text-label-sm text-on-surface-variant font-sans">Tahun pengalaman</div>
       </div>
       <div class="bg-surface-container-low p-6 rounded-md transition-colors duration-150 ease-out hover:bg-surface-dim">

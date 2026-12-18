@@ -21,19 +21,19 @@ import TechChip from './TechChip.vue'
 const categories = [
   {
     name: 'Frontend',
-    items: ['Vue.js', 'Nuxt 3', 'TypeScript', 'Tailwind CSS', 'Vite', 'HTML5/CSS3']
+    items: ['Next.js', 'React.js', 'HTML', 'CSS', 'Tailwind CSS', 'Bootstrap']
   },
   {
     name: 'Backend',
-    items: ['Node.js', 'Express', 'Go', 'REST API', 'GraphQL', 'PostgreSQL']
+    items: ['Laravel', 'Livewire', 'PHP']
   },
   {
-    name: 'System Design',
-    items: ['Microservices', 'State Management', 'Caching', 'Clean Architecture', 'Performance']
+    name: 'Database',
+    items: ['MySQL', 'PostgreSQL']
   },
   {
-    name: 'DevOps & Tooling',
-    items: ['Git', 'Docker', 'Vercel', 'CI/CD Pipelines', 'Linux', 'Vitest']
+    name: 'Tools & DevOps',
+    items: ['Git', 'GitLab', 'Sourcetree', 'Postman', 'VS Code', 'phpMyAdmin']
   }
 ]
 </script>

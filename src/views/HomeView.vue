@@ -2,16 +2,13 @@
   <div class="min-h-screen bg-background text-on-background">
     <AppHeader />
     <main>
-      <div id="beranda">
+      <div id="tentang">
         <Hero />
       </div>
       <div id="statistik">
         <StatsBento />
       </div>
       <div id="proyek" class="py-8">
-        <div class="max-w-6xl mx-auto px-5 md:px-8 mb-6">
-          <h2 class="font-display text-headline-lg font-medium">Studi Kasus Proyek</h2>
-        </div>
         <ProjectGrid />
       </div>
       <div id="keahlian">

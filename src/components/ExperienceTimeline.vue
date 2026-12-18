@@ -20,9 +20,9 @@
 
 <script setup lang="ts">
 const milestones = [
-  { year: '2024 — Sekarang', title: 'Full-Stack Developer', description: 'Memimpin arsitektur frontend untuk startup teknologi di Jakarta.' },
-  { year: '2022 — 2024', title: 'Senior Frontend Engineer', description: 'Optimasi performa UI untuk aplikasi e-commerce berskala nasional.' },
-  { year: '2020 — 2022', title: 'Backend Developer', description: 'Pengembangan infrastruktur mikro-layanan menggunakan Node.js dan PostgreSQL.' },
-  { year: '2018 — 2020', title: 'Frontend Developer', description: 'Awal karir profesional fokus pada UI komponen dan sistem desain.' }
+  { year: 'Des 2022 — Sekarang', title: 'Full-Stack Developer', description: 'Beauty World — Jakarta. Menyembuhkan dan memelihara sistem ERP serta platform reseller dengan Laravel, Livewire, PHP, dan MySQL. Mengembangkan aplikasi HRIS berbasis Next.js untuk pengelolaan HR, serta integrasi REST API dan otomatisasi sistem promosi berdasarkan data.' },
+  { year: 'Nov 2021 — Des 2022', title: 'Data Entry', description: 'PT Lingkup Inovasi Teknologi — Bogor. Membantu pengembangan sistem internal berbasis PHP, debugging, perbaikan bug, implementasi fitur user, serta optimasi query database MySQL dan PostgreSQL.' },
+  // { year: '2024 — Sekarang', title: 'Full-Stack Developer', description: 'Memimpin arsitektur frontend untuk startup teknologi di Jakarta.' },
+  // { year: '2022 — 2024', title: 'Senior Frontend Engineer', description: 'Optimasi performa UI untuk aplikasi e-commerce berskala nasional.' }
 ]
 </script>

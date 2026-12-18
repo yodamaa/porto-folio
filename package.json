@@ -14,7 +14,9 @@
     "lint:eslint": "eslint . --fix --cache"
   },
   "dependencies": {
+    "pdf-parse": "^2.4.5",
     "pinia": "^4.1.0",
+    "simple-icons": "^16.41.0",
     "vue": "^3.5.47",
     "vue-router": "^5.6.1"
   },
